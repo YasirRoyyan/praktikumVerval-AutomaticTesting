@@ -78,7 +78,7 @@ jobs:
   deploy:
     name: 5. Deploy (simulasi)
     needs: e2e              # quality gate: semua test harus lulus
-    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+    if: github.ref == 'refs/heads/master' && github.event_name == 'push'
     runs-on: ubuntu-latest
     steps:
       - run: echo "Semua quality gate lulus. Di proyek nyata, di sini aplikasi dirilis."
