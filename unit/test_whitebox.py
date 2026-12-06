@@ -3,7 +3,7 @@ from nilai import hitung_nilai_akhir
 
 KASUS = [
     ("WB-01", (80, 70, 90),    "Lulus"),
-    ("WB-02", (50, 50, 50),    "Tidak Lulus"),
+    ("WB-02", (50, 70, 80),    "Tidak Lulus"),
     ("WB-03", (-5, 70, 80),    "Error: Nilai tidak valid"),
     ("WB-04", (70, 120, 80),   "Error: Nilai tidak valid"),
     ("WB-05", (0, 0, 0),       "Tidak Lulus"),
